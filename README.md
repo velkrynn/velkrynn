@@ -9,7 +9,7 @@ Software Engineering student focusing on **Linux**, **DevOps**, and **Web Infras
 ![Git](https://img.shields.io/badge/Git-GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 #### 📌 Current Focus
-- Containerizing web applications (`BishkekClimat`, `sultan-cargo`) and orchestrating services with Docker Compose
+- Containerizing web applications (`BishkekClimat`, `SultanCargo`) and orchestrating services with Docker Compose
 - Configuring reverse proxies, DNS, and HTTPS routing
 - Administering Linux environments and self-hosted homelab services
 
