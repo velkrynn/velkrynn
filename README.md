@@ -1,6 +1,6 @@
 ### Hi, I'm velkrynn 👋
 
-Software Engineering student focusing on **Linux**, **DevOps**, and **Web Infrastructure**.
+Software Engineering student focusing on learning **Linux**, **DevOps**, and **Web Infrastructure**.
 
 ![Linux](https://img.shields.io/badge/Linux-Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
